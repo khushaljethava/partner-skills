@@ -1,6 +1,6 @@
-# Backlink opportunities finder for AI tools
+# SaaS backlink opportunities finder
 
-Find backlink opportunities for your AI tool from your coding agent. This skill lists your product on [SolopreneursHub](https://www.solopreneurshub.com), finds relevant AI tools, and drafts concrete partnership outreach for guest posts, comparison pages, integrations, alternative mentions, and co-marketing.
+Find backlink opportunities for your SaaS product from your coding agent. This skill lists your product on [SolopreneursHub](https://www.solopreneurshub.com), finds relevant SaaS products, and drafts concrete partnership outreach for guest posts, comparison pages, integrations, alternative mentions, and co-marketing.
 
 The goal is link-worthy collaboration, not bulk backlink placement or link exchanges. Nothing is sent without your approval.
 

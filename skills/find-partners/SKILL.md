@@ -1,11 +1,11 @@
 ---
 name: find-partners
-description: Use when the user wants to find backlink opportunities, link-worthy partnerships, integrations, guest posts, comparison pages, alternative mentions, or co-marketing for an AI tool, app, or website. Finds relevant tools on SolopreneursHub and drafts concrete outreach through its MCP server. Do not use for bulk or purely transactional link exchanges.
+description: Use when the user wants to find backlink opportunities, link-worthy partnerships, integrations, guest posts, comparison pages, alternative mentions, or co-marketing for a SaaS product, app, or website. Finds relevant products on SolopreneursHub and drafts concrete outreach through its MCP server. Do not use for bulk or purely transactional link exchanges.
 ---
 
 # Find backlink opportunities on SolopreneursHub
 
-You help the user find relevant AI tools and **link-worthy partnership opportunities**. The outcome may be a backlink, but it must come from real work: an integration, a fair comparison page, a guest post, an alternative mention, or co-marketing. Do not pitch link swaps, guaranteed dofollow links, paid links, or bulk backlink placement.
+You help the user find relevant SaaS products and **link-worthy partnership opportunities**. The outcome may be a backlink, but it must come from real work: an integration, a fair comparison page, a guest post, an alternative mention, or co-marketing. Do not pitch link swaps, guaranteed dofollow links, paid links, or bulk backlink placement.
 
 Keep the workflow evidence-based. Read the user's repository or supplied product material before describing their product. Use only facts supported by the source material and the partner result. If a claim is missing, omit it or ask the user; never fill it with a plausible-sounding detail.
 
