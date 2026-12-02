@@ -40,7 +40,7 @@ mkdir -p ~/.codex/skills && cp -r skills/find-partners ~/.codex/skills/
 | Tool | What it does |
 |---|---|
 | `submit_listing` | Lists your tool (reviewed by a human before it goes live) |
-| `find_partners` | Tools that fit yours, with an Open PageRank authority score |
+| `find_partners` | Tools that fit yours, ranked by category and tag overlap |
 | `send_request` | Sends one proposal (10 per 30 days) |
 | `my_requests` | Incoming and sent requests; counts are free |
 | `unlock` | Reveals one request's details: 2 free, then 1 credit |

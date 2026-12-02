@@ -21,7 +21,7 @@ Call `find_partners`. If it says to list the tool first:
 If they own several tools, ask which one and pass `listingId`.
 
 ## 2. Pick partners
-From `find_partners`, only results with `canRequest: true` can be contacted; others haven't joined yet (mention the count, don't pitch them). Read each candidate's tagline and URL and shortlist **3–5** where you can name a specific, believable reason to work together. Higher `authorityScore` (Open PageRank, 0–10) is a tie-breaker, not the goal.
+From `find_partners`, only results with `canRequest: true` can be contacted; others haven't joined yet (mention the count, don't pitch them). Read each candidate's tagline and URL and shortlist **3–5** where you can name a specific, believable reason to work together.
 
 For each shortlisted tool give: the proposal type (`integration`, `comparison`, `guest_post`, `alternative`, `co_marketing`) and one sentence on why it helps *their* users.
 
