@@ -1,8 +1,18 @@
-# SolopreneursHub Partner Skills
+# Backlink opportunities finder for AI tools
 
-Find AI tools to partner with, right from your coding agent. Your agent lists your tool on [SolopreneursHub](https://www.solopreneurshub.com), finds tools that fit, and drafts concrete proposals (integrations, comparison pages, guest posts, co-marketing). Nothing is sent without your OK.
+Find backlink opportunities for your AI tool from your coding agent. This skill lists your product on [SolopreneursHub](https://www.solopreneurshub.com), finds relevant AI tools, and drafts concrete partnership outreach for guest posts, comparison pages, integrations, alternative mentions, and co-marketing.
+
+The goal is link-worthy collaboration, not bulk backlink placement or link exchanges. Nothing is sent without your approval.
 
 Works with **Claude Code** and **OpenAI Codex** through the SolopreneursHub MCP server: `https://www.solopreneurshub.com/api/mcp`.
+
+## What it finds
+
+- Guest post and editorial contribution opportunities
+- Comparison and alternative-tool pages
+- Integration and directory placements
+- Co-marketing campaigns that can earn relevant mentions
+- Partnership prospects ranked by category and tag overlap
 
 ## 1. Get an API key
 Sign in at [solopreneurshub.com/dashboard/partners](https://www.solopreneurshub.com/dashboard/partners), create a key, and set it in your shell:
@@ -36,7 +46,7 @@ Copy the skill so Codex can use it:
 mkdir -p ~/.codex/skills && cp -r skills/find-partners ~/.codex/skills/
 ```
 
-## Tools
+## MCP tools
 | Tool | What it does |
 |---|---|
 | `submit_listing` | Lists your tool (reviewed by a human before it goes live) |
@@ -47,8 +57,8 @@ mkdir -p ~/.codex/skills && cp -r skills/find-partners ~/.codex/skills/
 | `respond_request` | Accept or decline; contact emails are shared only on accept |
 | `credits` | Balance and where to buy more (website only) |
 
-## How it stays clean
-Requests are partnership proposals between owners who opted in, not link swaps. Credits pay for access to people, never for links. Owners can turn requests off at any time, and every email has a one-click unsubscribe.
+## Link quality rules
+Requests are partnership proposals between owners who opted in, not link swaps. The skill never promises a backlink, dofollow status, anchor text, domain authority, traffic, or ranking improvement. Credits pay for access to request details, never for links. Owners can turn requests off at any time, and every email has a one-click unsubscribe.
 
 ## License
 MIT
