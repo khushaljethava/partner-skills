@@ -1,6 +1,9 @@
 {
   "name": "solopreneurshub",
-  "owner": { "name": "SolopreneursHub" },
+  "owner": {
+    "name": "SolopreneursHub"
+  },
+  "description": "SolopreneursHub plugins for AI tool makers: find partner tools and send partnership proposals.",
   "plugins": [
     {
       "name": "solopreneurshub-partners",
