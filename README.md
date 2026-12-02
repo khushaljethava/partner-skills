@@ -13,7 +13,7 @@ export SOLOPRENEURSHUB_API_KEY=shk_...
 
 ## 2a. Claude Code
 ```sh
-claude plugin marketplace add solopreneurshub/partner-skills
+claude plugin marketplace add khushaljethava/partner-skills
 claude plugin install solopreneurshub-partners@solopreneurshub
 ```
 Then ask: *"Find partners for my tool on SolopreneursHub."*
