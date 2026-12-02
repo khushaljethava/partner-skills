@@ -1,0 +1,9 @@
+{
+  "name": "solopreneurshub-partners",
+  "description": "List your AI tool on SolopreneursHub and find tools to partner with: integrations, comparison pages, guest posts and co-marketing, drafted by your agent and sent only with your OK.",
+  "version": "1.0.0",
+  "author": { "name": "SolopreneursHub" },
+  "homepage": "https://www.solopreneurshub.com/dashboard/partners",
+  "repository": "https://github.com/solopreneurshub/partner-skills",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "solopreneurshub": {
+      "type": "http",
+      "url": "https://www.solopreneurshub.com/api/mcp",
+      "headers": { "Authorization": "Bearer ${SOLOPRENEURSHUB_API_KEY}" }
+    }
+  }
+}

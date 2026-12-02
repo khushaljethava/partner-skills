@@ -1,0 +1,11 @@
+{
+  "name": "solopreneurshub",
+  "owner": { "name": "SolopreneursHub" },
+  "plugins": [
+    {
+      "name": "solopreneurshub-partners",
+      "source": "./",
+      "description": "Find partner tools for your AI product and send concrete partnership proposals via the SolopreneursHub MCP server."
+    }
+  ]
+}
